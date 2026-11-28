@@ -1,0 +1,29 @@
+# Informações de versão gravadas no RatoNoLabirinto.exe (aparecem em Propriedades > Detalhes).
+# Executáveis com nome de produto, versão e descrição costumam ser menos marcados por antivírus.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '041604B0',
+        [StringStruct('CompanyName', 'Hamster no Labirinto'),
+         StringStruct('FileDescription', 'Hamster no Labirinto - aprendizado por reforço'),
+         StringStruct('FileVersion', '1.0.0.0'),
+         StringStruct('InternalName', 'RatoNoLabirinto'),
+         StringStruct('LegalCopyright', ''),
+         StringStruct('OriginalFilename', 'RatoNoLabirinto.exe'),
+         StringStruct('ProductName', 'Hamster no Labirinto'),
+         StringStruct('ProductVersion', '1.0.0.0')])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1046, 1200])])
+  ]
+)
