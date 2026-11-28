@@ -12,8 +12,10 @@ andares: ele precisa comer todas as comidas espalhadas pelo caminho e só então
 
 ### Instalar (Windows 10/11, 64 bits)
 
-1. Baixe `HamsterNoLabirinto-Instalador-<versão>.exe` na página de
-   [Releases](https://github.com/DevSamuelSCesar/IaRato/releases) do repositório.
+1. Baixe `HamsterNoLabirinto-Instalador-<versão>.exe` em
+   [IaRato-download → Releases](https://github.com/DevSamuelSCesar/IaRato-download/releases/latest).
+   Esse repositório é público e contém só o instalador, então quem vai apenas usar o programa não precisa de
+   conta no GitHub nem de acesso a este código.
 2. Abra o arquivo. Enquanto o instalador não for assinado digitalmente, o Windows pode mostrar
    **"O Windows protegeu o computador"**: clique em **Mais informações → Executar assim mesmo**
    (veja [Assinatura digital](#assinatura-digital)).
@@ -326,3 +328,14 @@ ratmaze.spec             PyInstaller
 - o olfato aponta para o alvo;
 - o currículo sobe de nível e sorteia revisões;
 - salvar e carregar o cérebro reproduz os mesmos valores Q.
+
+### 11. Publicando uma nova versão
+
+O código fica neste repositório (privado); o instalador vai para o repositório público
+[IaRato-download](https://github.com/DevSamuelSCesar/IaRato-download), que só tem o README de uso e as Releases.
+
+```powershell
+powershell -ExecutionPolicy Bypass -File installer\build_installer.ps1 -Version 1.0.1
+gh release create v1.0.1 dist\instalador\HamsterNoLabirinto-Instalador-1.0.1.exe `
+  --repo DevSamuelSCesar/IaRato-download --title "Hamster no Labirinto 1.0.1" --notes "O que mudou…"
+```
